@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs & deploy caches
+dist/
+dist-ssr/
+.vercel/
+android/app/build/
+*.local
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Keystores & signing certificates
+*.jks
+*.keystore
+
+# Supabase local temp files
+supabase/.temp/
+supabase/.branches/
+
+# Logs & OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
